@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'pages/settings_page.dart';
+import 'pages/home_shell.dart';
 import 'services/prefs_service.dart';
 
 /// 步骤一：主题记忆。
@@ -50,7 +50,7 @@ class _LocalStoreAppState extends State<LocalStoreApp> {
         ),
       ),
       themeMode: _themeMode,
-      home: SettingsPage(
+      home: HomeShell(
         themeMode: _themeMode,
         onThemeModeChanged: _changeThemeMode,
       ),
